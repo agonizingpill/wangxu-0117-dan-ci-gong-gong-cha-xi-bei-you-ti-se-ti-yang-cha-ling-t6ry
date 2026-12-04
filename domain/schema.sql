@@ -97,3 +97,40 @@ CREATE TABLE stock_events (
     note TEXT NOT NULL,
     observed_at INTEGER NOT NULL
 );
+-- Counter intake of cracked cups: one row per observed crack at the counter,
+-- linked back to the original custody chain (hold/release/return receipt).
+CREATE TABLE inspection_crack_reports (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    report_code TEXT NOT NULL UNIQUE,
+    cup TEXT NOT NULL REFERENCES spare_cups(code),
+    hold TEXT REFERENCES cup_holds(code),
+    release TEXT REFERENCES display_releases(code),
+    return_receipt TEXT,
+    session_code TEXT NOT NULL,
+    observed_at INTEGER NOT NULL,
+    morphology TEXT NOT NULL,
+    cause_code TEXT NOT NULL CHECK(cause_code IN ('thermal_shock','glaze_defect','impact','unknown')),
+    cause_note TEXT NOT NULL,
+    reported_by TEXT NOT NULL
+);
+-- Append-only marks on an original order (or an unaccepted advice) after a
+-- recomputation. The original release proof and ranking snapshot are never
+-- rewritten; this table records the recalculated preference beside the order.
+CREATE TABLE recalc_annotations (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    annotation_code TEXT NOT NULL UNIQUE,
+    target_kind TEXT NOT NULL CHECK(target_kind IN ('release','advice')),
+    target_ref TEXT NOT NULL,
+    setting TEXT NOT NULL,
+    vacancy TEXT,
+    original_snapshot TEXT NOT NULL,
+    original_top_cup TEXT,
+    original_fingerprint TEXT NOT NULL,
+    recalc_method TEXT NOT NULL CHECK(recalc_method IN ('fresh_rank','shortlist_recheck')),
+    recalc_snapshot TEXT,
+    recalc_top_cup TEXT,
+    recalc_fingerprint TEXT NOT NULL,
+    changed INTEGER NOT NULL CHECK(changed IN (0,1)),
+    detail TEXT NOT NULL,
+    created_at INTEGER NOT NULL
+);

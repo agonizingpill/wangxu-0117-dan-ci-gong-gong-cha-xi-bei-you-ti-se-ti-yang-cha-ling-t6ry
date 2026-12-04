@@ -1,0 +1,656 @@
+{
+  "brief": "柜台连收裂杯，开席前只够查验一组",
+  "groups": [
+    {
+      "crack_count": 5,
+      "crack_reports": [
+        {
+          "cause": "thermal_shock",
+          "cup": "CUP-PALE-09",
+          "morphology": "杯身纵向贯通裂纹,口沿带惊口",
+          "report": "CRACK-LATE-2",
+          "return_receipt": "RET-LATE-D2",
+          "session": "S1秋茶会(晚到归还)"
+        },
+        {
+          "cause": "glaze_defect",
+          "cup": "CUP-PALE-04",
+          "morphology": "釉面网状开片，胎体未见裂",
+          "report": "CRACK-H-04",
+          "return_receipt": "RET-S2-04",
+          "session": "S2寒露席"
+        },
+        {
+          "cause": "thermal_shock",
+          "cup": "CUP-PALE-05",
+          "morphology": "口沿一处直线惊裂并延伸至杯腹",
+          "report": "CRACK-LATE-1",
+          "return_receipt": "RET-LATE-D1",
+          "session": "S3霜降展(晚到归还)"
+        },
+        {
+          "cause": "impact",
+          "cup": "CUP-PALE-07",
+          "morphology": "底足磕裂并伴小崩口",
+          "report": "CRACK-H-07",
+          "return_receipt": "RET-S3-07",
+          "session": "S3霜降展"
+        },
+        {
+          "cause": "glaze_defect",
+          "cup": "CUP-PALE-08",
+          "morphology": "釉面开片呈网状，口沿釉层剥落",
+          "report": "CRACK-H-08",
+          "return_receipt": "RET-S3-08",
+          "session": "S3霜降展"
+        }
+      ],
+      "cracked_cups": [
+        "CUP-PALE-04",
+        "CUP-PALE-05",
+        "CUP-PALE-07",
+        "CUP-PALE-08",
+        "CUP-PALE-09"
+      ],
+      "discrimination": {
+        "cause_classes": [
+          "thermal_shock",
+          "glaze_defect",
+          "impact"
+        ],
+        "cause_evidence": [
+          {
+            "cause": "thermal_shock",
+            "instances": 2,
+            "label": "热震惊裂（口沿/杯身直线裂，指向热茶注入与温差）",
+            "matched_intact_controls": true,
+            "morphologies": [
+              "口沿一处直线惊裂并延伸至杯腹",
+              "杯身纵向贯通裂纹,口沿带惊口"
+            ]
+          },
+          {
+            "cause": "glaze_defect",
+            "instances": 2,
+            "label": "釉系缺陷（釉面开片/网状裂，指向釉料或烧成批次）",
+            "matched_intact_controls": true,
+            "morphologies": [
+              "釉面开片呈网状，口沿釉层剥落",
+              "釉面网状开片，胎体未见裂"
+            ]
+          },
+          {
+            "cause": "impact",
+            "instances": 1,
+            "label": "机械磕碰（底足/口沿崩裂，指向搬运与摆放）",
+            "matched_intact_controls": true,
+            "morphologies": [
+              "底足磕裂并伴小崩口"
+            ]
+          }
+        ],
+        "intact_comparison_cups": [
+          "CUP-ALPHA",
+          "CUP-BETA",
+          "CUP-DARK",
+          "CUP-PALE-02",
+          "CUP-PALE-03",
+          "CUP-PALE-06",
+          "CUP-SHINY"
+        ],
+        "score": 100.0
+      },
+      "family": "GLAZE-PALE",
+      "family_settings": [
+        "TABLE-FRONT"
+      ],
+      "footprint_cups": [
+        "CUP-ALPHA",
+        "CUP-BETA",
+        "CUP-PALE-02",
+        "CUP-PALE-03",
+        "CUP-PALE-06"
+      ],
+      "joint_suspicion": true,
+      "next_date": "2026-12-05",
+      "next_event_risk_count": 5,
+      "next_event_risk_cups": [
+        {
+          "committed_release": "REL-ACCEPT-07",
+          "cup": "CUP-ALPHA",
+          "distance": 0.0,
+          "mark": "MARK-ALPHA",
+          "risk_causes": [
+            "thermal_shock",
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [],
+          "status": "checked_out"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-PALE-02",
+          "distance": 0.08165,
+          "mark": "MARK-PALE-02",
+          "risk_causes": [
+            "thermal_shock",
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-L",
+            "SLOT-R"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-PALE-06",
+          "distance": 0.141068,
+          "mark": "MARK-PALE-06",
+          "risk_causes": [
+            "thermal_shock",
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-L",
+            "SLOT-R"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-PALE-03",
+          "distance": 0.265908,
+          "mark": "MARK-PALE-03",
+          "risk_causes": [
+            "thermal_shock",
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-L",
+            "SLOT-R"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-BETA",
+          "distance": 0.528759,
+          "mark": "MARK-BETA",
+          "risk_causes": [
+            "thermal_shock",
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-L",
+            "SLOT-R"
+          ],
+          "status": "stock"
+        }
+      ],
+      "next_session": "S4-冬至茶会",
+      "overdue_outstanding_in_group": [],
+      "pair_label": "TABLE-FRONT × GLAZE-PALE",
+      "paired_exclusive": true,
+      "priority_score": 100.0,
+      "score_components": {
+        "crack_volume_index": 100.0,
+        "discrimination_score": 100.0,
+        "next_risk_index": 100.0,
+        "weights": {
+          "crack_volume": 0.35,
+          "discrimination": 0.35,
+          "next_risk": 0.3
+        }
+      },
+      "setting": "TABLE-FRONT",
+      "setting_families": [
+        "GLAZE-PALE"
+      ]
+    },
+    {
+      "crack_count": 2,
+      "crack_reports": [
+        {
+          "cause": "impact",
+          "cup": "CUP-INK-03",
+          "morphology": "底足横向磕裂",
+          "report": "CRACK-H-INK3",
+          "return_receipt": "RET-S1-BL03",
+          "session": "S1秋茶会"
+        },
+        {
+          "cause": "glaze_defect",
+          "cup": "CUP-INK-04",
+          "morphology": "墨边釉面细密开片",
+          "report": "CRACK-H-INK4",
+          "return_receipt": "RET-S3-BL04",
+          "session": "S3霜降展"
+        }
+      ],
+      "cracked_cups": [
+        "CUP-INK-03",
+        "CUP-INK-04"
+      ],
+      "discrimination": {
+        "cause_classes": [
+          "glaze_defect",
+          "impact"
+        ],
+        "cause_evidence": [
+          {
+            "cause": "glaze_defect",
+            "instances": 1,
+            "label": "釉系缺陷（釉面开片/网状裂，指向釉料或烧成批次）",
+            "matched_intact_controls": true,
+            "morphologies": [
+              "墨边釉面细密开片"
+            ]
+          },
+          {
+            "cause": "impact",
+            "instances": 1,
+            "label": "机械磕碰（底足/口沿崩裂，指向搬运与摆放）",
+            "matched_intact_controls": true,
+            "morphologies": [
+              "底足横向磕裂"
+            ]
+          }
+        ],
+        "intact_comparison_cups": [
+          "CUP-INK-02",
+          "CUP-INK-05",
+          "CUP-INK-06",
+          "CUP-INK-07",
+          "CUP-OTHER"
+        ],
+        "score": 86.7
+      },
+      "family": "GLAZE-INK",
+      "family_settings": [
+        "TABLE-BACK"
+      ],
+      "footprint_cups": [
+        "CUP-INK-02",
+        "CUP-INK-05",
+        "CUP-INK-07",
+        "CUP-OTHER"
+      ],
+      "joint_suspicion": true,
+      "next_date": "2026-12-05",
+      "next_event_risk_count": 4,
+      "next_event_risk_cups": [
+        {
+          "committed_release": null,
+          "cup": "CUP-OTHER",
+          "distance": 0.0,
+          "mark": "MARK-OTHER",
+          "risk_causes": [
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-BL"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-INK-02",
+          "distance": 0.033333,
+          "mark": "MARK-INK-02",
+          "risk_causes": [
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-BL"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-INK-07",
+          "distance": 0.057735,
+          "mark": "MARK-INK-07",
+          "risk_causes": [
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-BR"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-INK-05",
+          "distance": 0.164983,
+          "mark": "MARK-INK-05",
+          "risk_causes": [
+            "glaze_defect",
+            "impact"
+          ],
+          "slots": [
+            "SLOT-BL",
+            "SLOT-BR"
+          ],
+          "status": "stock"
+        }
+      ],
+      "next_session": "S4-冬至茶会",
+      "overdue_outstanding_in_group": [
+        {
+          "cup": "CUP-INK-06",
+          "receipt": "CHECK-S3-BR06",
+          "release": "REL-S3-BR06"
+        }
+      ],
+      "pair_label": "TABLE-BACK × GLAZE-INK",
+      "paired_exclusive": true,
+      "priority_score": 68.34,
+      "score_components": {
+        "crack_volume_index": 40.0,
+        "discrimination_score": 86.7,
+        "next_risk_index": 80.0,
+        "weights": {
+          "crack_volume": 0.35,
+          "discrimination": 0.35,
+          "next_risk": 0.3
+        }
+      },
+      "setting": "TABLE-BACK",
+      "setting_families": [
+        "GLAZE-INK"
+      ]
+    },
+    {
+      "crack_count": 1,
+      "crack_reports": [
+        {
+          "cause": "thermal_shock",
+          "cup": "CUP-CEL-03",
+          "morphology": "口沿惊裂",
+          "report": "CRACK-H-CEL3",
+          "return_receipt": "RET-S3-CL03",
+          "session": "S3霜降展"
+        }
+      ],
+      "cracked_cups": [
+        "CUP-CEL-03"
+      ],
+      "discrimination": {
+        "cause_classes": [
+          "thermal_shock"
+        ],
+        "cause_evidence": [
+          {
+            "cause": "thermal_shock",
+            "instances": 1,
+            "label": "热震惊裂（口沿/杯身直线裂，指向热茶注入与温差）",
+            "matched_intact_controls": true,
+            "morphologies": [
+              "口沿惊裂"
+            ]
+          }
+        ],
+        "intact_comparison_cups": [
+          "CUP-CEL-01",
+          "CUP-CEL-02",
+          "CUP-CEL-04",
+          "CUP-CEL-05"
+        ],
+        "score": 73.3
+      },
+      "family": "GLAZE-CEL",
+      "family_settings": [
+        "TABLE-CORNER"
+      ],
+      "footprint_cups": [
+        "CUP-CEL-01",
+        "CUP-CEL-02",
+        "CUP-CEL-04",
+        "CUP-CEL-05"
+      ],
+      "joint_suspicion": true,
+      "next_date": "2026-12-05",
+      "next_event_risk_count": 4,
+      "next_event_risk_cups": [
+        {
+          "committed_release": null,
+          "cup": "CUP-CEL-01",
+          "distance": 0.0,
+          "mark": "MARK-CEL-01",
+          "risk_causes": [
+            "thermal_shock"
+          ],
+          "slots": [
+            "SLOT-CL"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-CEL-04",
+          "distance": 0.061237,
+          "mark": "MARK-CEL-04",
+          "risk_causes": [
+            "thermal_shock"
+          ],
+          "slots": [
+            "SLOT-CL"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-CEL-02",
+          "distance": 0.156041,
+          "mark": "MARK-CEL-02",
+          "risk_causes": [
+            "thermal_shock"
+          ],
+          "slots": [
+            "SLOT-CL"
+          ],
+          "status": "stock"
+        },
+        {
+          "committed_release": null,
+          "cup": "CUP-CEL-05",
+          "distance": 0.431186,
+          "mark": "MARK-CEL-05",
+          "risk_causes": [
+            "thermal_shock"
+          ],
+          "slots": [
+            "SLOT-CL"
+          ],
+          "status": "stock"
+        }
+      ],
+      "next_session": "S4-冬至茶会",
+      "overdue_outstanding_in_group": [],
+      "pair_label": "TABLE-CORNER × GLAZE-CEL",
+      "paired_exclusive": true,
+      "priority_score": 56.66,
+      "score_components": {
+        "crack_volume_index": 20.0,
+        "discrimination_score": 73.3,
+        "next_risk_index": 80.0,
+        "weights": {
+          "crack_volume": 0.35,
+          "discrimination": 0.35,
+          "next_risk": 0.3
+        }
+      },
+      "setting": "TABLE-CORNER",
+      "setting_families": [
+        "GLAZE-CEL"
+      ]
+    }
+  ],
+  "next_date": "2026-12-05",
+  "next_session": "S4-冬至茶会",
+  "recalc_annotations": [
+    {
+      "annotation_code": "ANN-ORDER-01",
+      "changed": 1,
+      "created_at": 1796410457,
+      "detail": "接单依据快照 SNAP-ACCEPT-07（首选 CUP-ALPHA，指纹 7e9ea5c1be41）原样保留；按当前台账重检原短list，当前首选 CUP-PALE-02。原收据 proof 与指纹未改写。",
+      "id": 1,
+      "original_fingerprint": "7e9ea5c1be41695fe60c7f36528591d52114718dfcd7f7d157cb2fc7973b45e7",
+      "original_snapshot": "SNAP-ACCEPT-07",
+      "original_top_cup": "CUP-ALPHA",
+      "recalc_fingerprint": "b4465f8966d0cf0f29699db37d636b1597c33480369560fd5a26a33106fd9537",
+      "recalc_method": "shortlist_recheck",
+      "recalc_snapshot": null,
+      "recalc_top_cup": "CUP-PALE-02",
+      "setting": "TABLE-FRONT",
+      "target_kind": "release",
+      "target_ref": "REL-ACCEPT-07",
+      "vacancy": "SLOT-L"
+    },
+    {
+      "annotation_code": "ANN-ADVICE-R3",
+      "changed": 1,
+      "created_at": 1796410457,
+      "detail": "未接单建议 SNAP-ADVICE-R3 的接单时排名首选 CUP-ALPHA（指纹 81d02cd4e539）；随晚到归还与当前库存重算，新首选 CUP-PALE-02（fresh_rank）。",
+      "id": 2,
+      "original_fingerprint": "81d02cd4e539a75e062ce820ade30a3cab2cd7c2cc9c9eadf57b4cd101ec5ade",
+      "original_snapshot": "SNAP-ADVICE-R3",
+      "original_top_cup": "CUP-ALPHA",
+      "recalc_fingerprint": "eac9476380676b5ecf91edd505e77374028e3900e5678a7b2ffa1b2f611ef604",
+      "recalc_method": "fresh_rank",
+      "recalc_snapshot": "SNAP-RECALC-R7",
+      "recalc_top_cup": "CUP-PALE-02",
+      "setting": "TABLE-FRONT",
+      "target_kind": "advice",
+      "target_ref": "SNAP-ADVICE-R3",
+      "vacancy": "SLOT-R"
+    }
+  ],
+  "reconciliation": {
+    "current_acceptances": 1,
+    "outstanding_cups": [
+      {
+        "cup": "CUP-INK-06",
+        "mark": "MARK-INK-06",
+        "receipt": "CHECK-S3-BR06",
+        "release": "REL-S3-BR06",
+        "setting": "TABLE-BACK",
+        "signed_at": 1795345200,
+        "vacancy": "SLOT-BR"
+      }
+    ],
+    "overdue_outstanding": 1,
+    "receipts": 20,
+    "returned_damaged": 8,
+    "returned_intact": 10,
+    "unreconciled": []
+  },
+  "rules_applied": [
+    "历次领用/归还逐单对账；collected 未还列为欠还，不计完好",
+    "茶席与釉系 1:1 成对出现时合并为一个嫌疑组（合报）",
+    "按裂杯对账量、成因可分辨性、下场同风险层杯数加权排序，只取首选一组",
+    "晚到归还按 hold→release 原收据链归属，不新立领用",
+    "未接单建议随当前台账重算；接单依据快照留痕，首选变化在原单追加重算标注"
+  ],
+  "winner": {
+    "family": "GLAZE-PALE",
+    "inspection_cups": [
+      {
+        "committed_release": "REL-ACCEPT-07",
+        "cup": "CUP-ALPHA",
+        "distance": 0.0,
+        "mark": "MARK-ALPHA",
+        "risk_causes": [
+          "thermal_shock",
+          "glaze_defect",
+          "impact"
+        ],
+        "slots": [],
+        "status": "checked_out"
+      },
+      {
+        "committed_release": null,
+        "cup": "CUP-PALE-02",
+        "distance": 0.08165,
+        "mark": "MARK-PALE-02",
+        "risk_causes": [
+          "thermal_shock",
+          "glaze_defect",
+          "impact"
+        ],
+        "slots": [
+          "SLOT-L",
+          "SLOT-R"
+        ],
+        "status": "stock"
+      },
+      {
+        "committed_release": null,
+        "cup": "CUP-PALE-06",
+        "distance": 0.141068,
+        "mark": "MARK-PALE-06",
+        "risk_causes": [
+          "thermal_shock",
+          "glaze_defect",
+          "impact"
+        ],
+        "slots": [
+          "SLOT-L",
+          "SLOT-R"
+        ],
+        "status": "stock"
+      },
+      {
+        "committed_release": null,
+        "cup": "CUP-PALE-03",
+        "distance": 0.265908,
+        "mark": "MARK-PALE-03",
+        "risk_causes": [
+          "thermal_shock",
+          "glaze_defect",
+          "impact"
+        ],
+        "slots": [
+          "SLOT-L",
+          "SLOT-R"
+        ],
+        "status": "stock"
+      },
+      {
+        "committed_release": null,
+        "cup": "CUP-BETA",
+        "distance": 0.528759,
+        "mark": "MARK-BETA",
+        "risk_causes": [
+          "thermal_shock",
+          "glaze_defect",
+          "impact"
+        ],
+        "slots": [
+          "SLOT-L",
+          "SLOT-R"
+        ],
+        "status": "stock"
+      }
+    ],
+    "pair": "TABLE-FRONT × GLAZE-PALE",
+    "priority_score": 100.0,
+    "reference_cracked_cups": [
+      "CUP-PALE-04",
+      "CUP-PALE-05",
+      "CUP-PALE-07",
+      "CUP-PALE-08",
+      "CUP-PALE-09"
+    ],
+    "setting": "TABLE-FRONT"
+  }
+}

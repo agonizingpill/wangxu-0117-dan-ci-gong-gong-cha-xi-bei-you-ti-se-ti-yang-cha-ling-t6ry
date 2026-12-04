@@ -19,3 +19,13 @@ Python 3.11.2 标准库。运行 `python3 -m app seed`、`python3 -m app demo`�
 7. 11:00 归还并记录外观，损坏杯进入隔离。
 
 [色差及库存](docs/glaze-matching.md) 和 [柜台流转](docs/counter-flow.md) 解释详细规则。
+
+## 开席前裂杯选组
+
+柜台收到连串裂杯、查验力量只够一组时，用对账—合报—评分流程产出选组依据：
+
+```bash
+python3 tools/run_inspection_task.py
+```
+
+该脚本经 `domain/scenario_ledger.py` 用同一套领域命令重建历次领用/归还台账（含晚到归还、欠还杯、未接单建议与当日接单），由 `domain/inspection.py` 完成：逐单对账（欠还不计完好）、按「茶席×釉系」1:1 成对合报嫌疑、按裂杯量/成因可分辨性/下场同风险层杯数评分选一组、把重算首选以只追加标注写回原单。报告生成在 `docs/inspection-selection.md`，结构化结果在 `docs/inspection-decision.json`。也可直接调用 `inspect.ledger`、`inspect.pick`、`inspect.crack`、`inspect.recalc`（权限见 `python3 -m app commands --role operator`）；语义测试见 `tests/test_inspection.py`。
